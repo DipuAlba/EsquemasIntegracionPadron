@@ -35,7 +35,7 @@
     "Idioma": {
       "type": "string",
       "description": "Idioma en formato RFC 4646:2006 – ISO 639",
-      "pattern": "^[a-zA-Z]{2,3}(-[a-zA-Z]{2,3})?$"
+      "pattern": "^[a-zA-Z]{2,3}(-[a-zA-Z]{2,3})?(-([a-zA-Z0-9]{5,8}|[0-9][a-zA-Z0-9]{3}))?$"
     },
     "Tramitador": {
       "type": "string",
